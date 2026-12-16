@@ -3,7 +3,7 @@ my_dict = {
     'list': [5, 'hi2all', False, 36.6, None, None, 0],
     'dict': {'Mon': 'work1', 'Tue': 'work2', 'Wedn': 'work3', 'Thurs': 'work4', 'Fr': 'work5'},
     'set': {2027, 'как дела?', '23:30', True, 120.80}
-          }
+}
 
 print(my_dict['tuple'][-1])
 
