@@ -8,10 +8,12 @@ my_dict = {
 print(my_dict['tuple'][-1])
 
 my_dict['list'].append('100%')
-my_dict['list'].pop(2)
+my_dict['list'].pop(1)
 
-my_dict['dict']['Sunday'] = 'Freday'
+my_dict['dict']['i am a tuple'] = ('все', 'очень', 'сложно', 100, '%')
 del my_dict['dict']['Tue']
 
 my_dict['set'].add(False)
 my_dict['set'].remove(120.80)
+
+print(my_dict)
