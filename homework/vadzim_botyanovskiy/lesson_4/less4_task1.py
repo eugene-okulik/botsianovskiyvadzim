@@ -10,7 +10,7 @@ print(my_dict['tuple'][-1])
 my_dict['list'].append('100%')
 my_dict['list'].pop(1)
 
-my_dict['dict']['i am a tuple'] = ('все', 'очень', 'сложно', 100, '%')
+my_dict['dict'][('i am a tuple',)] = (300)
 del my_dict['dict']['Tue']
 
 my_dict['set'].add(False)
